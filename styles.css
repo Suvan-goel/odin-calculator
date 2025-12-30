@@ -1,0 +1,150 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+body {
+    height: 100vh;
+    background-color: rgb(33, 32, 32);
+}
+
+.container {
+    gap: 200px;
+}
+
+.innerContainer {
+    gap: 30px;
+    justify-content: start;
+    color: white;
+}
+
+.header {
+    font-size: 30px;
+    font-weight: 700;
+    align-self: center;
+}
+
+.copyright {
+    align-items: center;
+    color: rgba(255, 255, 255, 0.245);
+    font-size: 15px;
+    font-weight: 600;
+}
+
+body, div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+body .calculator,
+.controls,
+.history,
+.calcDisplay,
+.innerContainer {
+    flex-direction: column;
+}
+
+.calculator {
+    padding: 15px 15px 15px 15px;
+    gap: 15px;
+    border-radius: 15px;
+    height: 500px;
+    width: 330px;
+    background-color: rgb(57, 57, 57);
+    justify-content: space-between;
+}
+
+.screen {
+    justify-content: flex-end;
+    border: black solid 2px;
+    height: 100px;
+    width: 100%;
+    border-radius: 9px;
+    text-align: right;
+    direction: ltr;
+    padding: 10px;
+    font-size: 40px;
+    font-weight: 400;
+    background-color: black;
+    color: green;
+}
+
+.controls {
+    height: 370px;
+    width: 100%;
+    justify-content: space-evenly;
+}
+
+.button-row {
+    width: 100%;
+    justify-content: space-between;
+    height: 100%;
+    margin: 6px;
+}
+
+button {
+    border-radius: 10px;
+    border-style: none;
+    height: 100%;
+    width: 100%;
+    margin: 6px;
+    background-color: rgb(94, 94, 94);
+    color: white;
+    font-size: 20px;
+}
+
+button:hover {
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+    background-color: rgb(83, 83, 83);
+}
+
+.ac {
+    background-color: rgb(249, 63, 63);
+}
+
+.ac:hover {
+    background-color: rgb(198, 37, 37);
+}
+
+.equals {
+    background-color: rgb(38, 175, 38);
+    flex: 0 0 47%;
+}
+
+.equals:hover {
+    background-color: rgb(30, 136, 30);
+}
+
+.operator {
+    background-color: rgb(174, 114, 3);
+}
+
+.operator:hover {
+    background-color: rgb(131, 86, 3);
+}
+
+.history {
+    height: 480px;
+    width: 200px;
+    justify-content: start;
+    align-items: start;
+    color: white;
+    font-size: 35px;
+    font-weight: 900;
+}
+
+.calcDisplay {
+    height: 450px;
+    width: 200px;
+    font-size: 15px;
+    font-weight: 400;
+    justify-content: start;
+    align-items: start;
+    margin-top: 15px;
+    padding-top: 0px;
+    padding-left: 20px;
+    margin-left: 10px;
+    gap:10px;
+    border-left: rgb(38, 175, 38) solid 2px;
+}
